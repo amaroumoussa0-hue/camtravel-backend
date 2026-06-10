@@ -1,0 +1,9 @@
+POST http://localhost:8080/auth/register
+Content-Type: application/json
+
+{
+  "fullName": "Test User",
+  "email": "test@mail.com",
+  "phone": "123456",
+  "password": "123456"
+}
